@@ -18,7 +18,7 @@ By day, I build software for parks, camping, and RV management. Getting to combi
 ## Recent posts
 
 <!-- start latest posts -->
+- 2026-12-06: [Humans building for humans](https://danielleheberling.xyz/blog/humans-building-for-humans/)
 - 2026-11-01: [The Lambda I've wanted since 2017](https://danielleheberling.xyz/blog/the-lambda-ive-wanted-since-2017/)
 - 2026-10-02: [Pour one out for Infrastructure Composer](https://danielleheberling.xyz/blog/pour-one-out-for-infrastructure-composer/)
-- 2026-08-13: [Not All AI Builders Are Doing the Same Work](https://danielleheberling.xyz/blog/types-of-ai-builders/)
 <!-- end latest posts -->
