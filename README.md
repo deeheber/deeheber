@@ -18,7 +18,7 @@ By day, I build software for parks, camping, and RV management. Getting to combi
 ## Recent posts
 
 <!-- start latest posts -->
-- 2026-12-29: [I hate bragging about myself, so I asked AI to help](https://danielleheberling.xyz/blog/let-ai-help-you-brag/)
+- 2027-01-01: [I hate bragging about myself, so I asked AI to help](https://danielleheberling.xyz/blog/let-ai-help-you-brag/)
 - 2026-12-26: [Work with Purpose](https://danielleheberling.xyz/blog/work-with-purpose/)
 - 2026-12-06: [Humans building for humans](https://danielleheberling.xyz/blog/humans-building-for-humans/)
 <!-- end latest posts -->
